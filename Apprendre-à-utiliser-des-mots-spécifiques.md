@@ -6,10 +6,11 @@ Avec l'un des mots :
 
 ## Une liste de mots auxquels je veux m'y habituer :
 
-- [ ] autant que
+- [x] autant que
 - [ ] alors que
 - [ ] car
 - [ ] quand même
+- [ ] en outre
 - [ ] au fond
 - [ ] tant
 - [ ] surtout
