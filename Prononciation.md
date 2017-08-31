@@ -1,4 +1,4 @@
 ## Mots que je ne peux pas prononcer
 
-- [ ] madame
-- [ ] n'importe
+- [x] madame
+- [x] n'importe
