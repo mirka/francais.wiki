@@ -7,9 +7,9 @@ Avec l'un des mots :
 ## Une liste de mots auxquels je veux m'y habituer :
 
 - [x] autant que
-- [ ] alors que
-- [ ] car
-- [ ] quand même
+- [x] alors que
+- [x] car
+- [x] quand même
 - [ ] en outre
 - [ ] au fond
 - [ ] tant
