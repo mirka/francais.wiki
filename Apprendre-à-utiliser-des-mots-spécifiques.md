@@ -10,9 +10,9 @@ Avec l'un des mots :
 - [x] alors que
 - [x] car
 - [x] quand même
-- [ ] en outre
-- [ ] au fond
-- [ ] tant
+- [x] en outre
+- [x] au fond
+- [x] tant
 - [ ] surtout
 - [ ] tant que
 - [ ] cependent
