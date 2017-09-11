@@ -15,7 +15,7 @@ Avec l'un des mots :
 - [x] tant
 - [ ] surtout
 - [ ] tant que
-- [ ] cependent
+- [ ] cependant
 - [ ] autrefois
 - [ ] bien que
 - [ ] plutôt
