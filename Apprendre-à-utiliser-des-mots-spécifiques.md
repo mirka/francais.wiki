@@ -13,9 +13,9 @@ Avec l'un des mots :
 - [x] en outre
 - [x] au fond
 - [x] tant
-- [ ] surtout
-- [ ] tant que
-- [ ] cependant
+- [x] surtout
+- [x] tant que
+- [x] cependant
 - [ ] autrefois
 - [ ] bien que
 - [ ] plutôt
