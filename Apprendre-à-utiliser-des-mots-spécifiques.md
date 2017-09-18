@@ -16,7 +16,7 @@ Avec l'un des mots :
 - [x] surtout
 - [x] tant que
 - [x] cependant
-- [ ] autrefois
+- [x] autrefois
 - [ ] bien que
 - [ ] plutôt
 - [ ] tout de même
