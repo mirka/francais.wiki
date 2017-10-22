@@ -21,16 +21,16 @@ Avec l'un des mots :
 - [ ] plutôt
 - [ ] tout de même
 - [ ] tellement
-- [ ] toutefois
+- [x] toutefois
 - [ ] de toute façon
-- [ ] jusqu'à
+- [x] jusqu'à
 - [ ] pourtant
-- [ ] depuis
-- [ ] derrière
-- [ ] devant
+- [x] depuis
+- [x] derrière
+- [x] devant
 - [ ] envers
-- [ ] malgré
-- [ ] sous
+- [x] malgré
+- [x] sous
 - [ ] suivant
 - [ ] selon
 - [ ] vers
